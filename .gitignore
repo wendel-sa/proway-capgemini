@@ -1,0 +1,15 @@
+# IntelliJ IDEA / IDEs
+.idea/
+*.iml
+*.iws
+out/
+build/
+bin/
+
+# Arquivos de dados locais da aplicação
+produtos.csv
+
+
+# OS Files
+.DS_Store
+Thumbs.db
